@@ -1,0 +1,57 @@
+body {
+  background-color: rgb(211, 43, 43);
+}
+
+.title {
+  text-align: center;
+  animation: boing 2.3s infinite;
+  font-size: 17px;
+  color: white;
+}
+
+@keyframes boing {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.border-date {
+  background-color: red;
+  color: white;
+  border-radius: 24px;
+  padding: 1px;
+  width: 230px;
+  text-align: center;
+  margin: auto;
+}
+
+.container-text {
+  text-align: center;
+  background-color: rgb(158, 54, 54);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+  border: 1px solid white;
+}
+
+.container-all {
+  padding: 20px;
+}
+
+.box {
+  background-color: rgb(167, 5, 5);
+  border-radius: 24px;
+  padding: 20px;
+  margin: 20px;
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  border: 1px solid white;
+}
